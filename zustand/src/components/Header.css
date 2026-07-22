@@ -1,0 +1,22 @@
+#Header{
+    height: 12%;
+    width: 100%;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    background-color: #000e5c;
+    padding: 20px;
+    color:white;
+}
+.inprogress-task{
+    border : 1px solid white;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #87a4feef;
+    transition: all ease-in-out 1s;
+}
+.inprogress-task:hover{
+    background-color: #f3f3f3;
+    color:black;
+}

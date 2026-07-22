@@ -1,0 +1,11 @@
+:root {
+  color: black;
+  background: #74c3c3;
+}
+body{
+  height: 95vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: top;
+  align-items: center;
+}

@@ -1,0 +1,33 @@
+#taskform{
+    width: 100%;
+    height:8%;
+    background-color: #72b8ff70;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.task-input{
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    padding: 0px 20px;
+}
+.task-input input{
+    width: 90%;
+    height: 30px;
+    padding : 0px 10px;
+    border: 1px solid #ccc;
+    border-radius: 100px;
+}
+.task-input button{
+    width: 10%;
+    height: 30px;
+    margin-left: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #87a4feef;
+    color: white;
+}
