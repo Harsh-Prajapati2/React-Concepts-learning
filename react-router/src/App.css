@@ -1,0 +1,45 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+}
+
+.navbar{
+  background-color: green;
+  display: flex;
+  justify-content: center;
+}
+
+a{
+  text-decoration: none;
+  display: inline-block;
+  padding: 10px 30px;
+  color: white;
+  font-size: 20px;
+}
+
+a:hover{
+  background-color: white;
+  color: green;
+  transition: all 0.3s ease-in-out;
+}
+
+.page{
+  background-color: black;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 50px;
+}
+
+.active-link{
+  background-color: bisque;
+  color: red;
+}
