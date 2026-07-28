@@ -1,0 +1,10 @@
+body{
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+}
+.title{
+    font-size: 180px;
+    font-weight: 100;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
